@@ -1,7 +1,7 @@
 services:
   - type: web
     runtime: static
-    name: youlovebeejay-tiktok-pro
+    name: tiktokproguide
     buildCommand: ""
     staticPublishPath: public
     headers:
