@@ -158,5 +158,12 @@
 
   window.addEventListener("scroll", updateScrollCue, { passive: true });
   window.addEventListener("resize", updateScrollCue);
+  window.addEventListener("load", updateScrollCue);
+  document.querySelectorAll("img").forEach((img) => {
+    if (!img.complete) img.addEventListener("load", updateScrollCue, { once: true });
+  });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(updateScrollCue).catch(() => {});
+  }
   updateScrollCue();
 })();
