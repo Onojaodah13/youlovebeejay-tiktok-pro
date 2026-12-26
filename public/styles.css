@@ -713,63 +713,6 @@ body {
   word-break: break-all;
 }
 
-/* Bind Code Box & Copy Button */
-.bind-box {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 14px;
-  border-radius: 14px;
-  border: 1px solid var(--gold-line);
-  background: var(--muted-bg);
-}
-
-.bind-label {
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--fg-muted);
-}
-
-.bind-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 8px 6px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--gold);
-  background: rgba(212, 175, 55, 0.12);
-}
-
-.bind-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  color: var(--gold-bright);
-}
-
-.copy-btn {
-  padding: 6px 14px;
-  border-radius: 999px;
-  border: none;
-  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-  color: #161005;
-  font-size: 13px;
-  font-weight: 800;
-  cursor: pointer;
-  transition: transform 0.15s ease, filter 0.15s ease;
-}
-
-.copy-btn:active {
-  transform: scale(0.95);
-}
-
-.copy-btn.copied {
-  background: var(--success);
-  color: #062116;
-}
-
 /* Method 2 Section (Below Method 1) */
 .method2-section {
   margin-top: 12px;
@@ -847,14 +790,6 @@ body {
 .block-link {
   display: block;
   margin-top: 4px;
-}
-
-.inline-bind {
-  margin-top: 8px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
 }
 
 .m2-closing {

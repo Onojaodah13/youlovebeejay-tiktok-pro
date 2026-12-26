@@ -90,40 +90,6 @@
     setStep(3);
   });
 
-  // Copy bind code buttons
-  async function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      try {
-        await navigator.clipboard.writeText(text);
-        return true;
-      } catch (_) {}
-    }
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    let ok = false;
-    try { ok = document.execCommand("copy"); } catch (_) {}
-    document.body.removeChild(ta);
-    return ok;
-  }
-
-  document.querySelectorAll(".copy-btn").forEach((btn) => {
-    btn.addEventListener("click", async () => {
-      const code = btn.dataset.copy || "106026824";
-      await copyText(code);
-      btn.textContent = "Copied!";
-      btn.classList.add("copied");
-      window.setTimeout(() => {
-        btn.textContent = "Copy";
-        btn.classList.remove("copied");
-      }, 2000);
-    });
-  });
-
   // Scroll reveal for unlocked guide
   function initReveal() {
     const items = Array.from(document.querySelectorAll("#guideContainer .reveal"));
